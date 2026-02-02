@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Learning Room</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <!-- Load Generated Data -->
+    <script src="progress_data.js"></script>
+</head>
+
+<body>
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <img src="assets/golang_room_logo.png" alt="Logo" class="logo">
+                <h2>Go Room</h2>
+            </div>
+
+            <nav class="nav-menu">
+                <h3>Completed Challenges</h3>
+                <ul id="challenge-list">
+                    <!-- Injected by JS -->
+                    <li>Loading...</li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Status: 🟢 Online</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-stage">
+            <div class="glass-card">
+                <header class="card-header">
+                    <div>
+                        <h1>Manifest's Avatar</h1>
+                        <p class="subtitle">Level <span id="level-indicator">1</span> Gopher</p>
+                    </div>
+                    <div class="xp-badge">
+                        <span id="xp-indicator">0</span> XP
+                    </div>
+                </header>
+
+                <div class="gopher-container">
+                    <div id="gopher-character" class="gopher idle">
+                        <img src="assets/go_gopher_mascot.png" alt="Gopher">
+                    </div>
+                    <div class="dialogue-box hidden" id="dialogue-box">
+                        <p id="dialogue-text">...</p>
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="progress-bar"></div>
+                    </div>
+                    <p class="progress-text">Next Level Progress</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Code Viewer Modal -->
+    <div id="code-modal" class="modal-overlay hidden">
+        <div class="modal-window">
+            <div class="modal-header">
+                <h3>Source Code Viewer</h3>
+                <button id="modal-close" class="btn-close">×</button>
+            </div>
+            <pre><code id="modal-content" class="language-go">...</code></pre>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

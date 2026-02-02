@@ -17,3 +17,4 @@ debug_*.txt
 
 # OS specifics
 .DS_Store
+GOROOM.md
