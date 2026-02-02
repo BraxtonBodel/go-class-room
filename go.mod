@@ -1,0 +1,3 @@
+module github.com/BraxtonBodel/Go
+
+go 1.25.6
